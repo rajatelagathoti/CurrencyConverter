@@ -3,6 +3,7 @@ import streamlit as st
 st.set_page_config(page_title="Currency Converter", page_icon="💱", layout="centered")
 
 st.title("Currency Converter 💱")
+st.markdown('<style>button[data-testid="stBaseButton-primary"]{background-color:#FF6B00!important;border-color:#FF6B00!important}</style>', unsafe_allow_html=True)
 
 # 1. Exchange Rate Input
 c_value = st.number_input(
